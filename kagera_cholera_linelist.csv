@@ -1,0 +1,548 @@
+case_id,date_onset,epi_week,district,age,sex,age_group,outcome,hospitalised,water_source,population,notes
+KAG0177,04/07/2024,27,Missenyi,30.0,male,15-59,Recovered,Yes,River,180000,
+KAG0078,10/07/2024,28,Ngara,43.0,Male,15-59,Recovered,No,River,240000,
+KAG0362,23/07/2024,30,Ngara,2.0,male,Under 5,Recovered,Yes,Well,240000,Rural household
+KAG0091,22/06/2024,25,Bukoba,11.0,Female,5-14,Recovered,No,Unknown,350000,
+KAG0369,15/06/2024,24,Muleba,77.0,Male,60+,Recovered,Yes,River,260000,
+KAG0211,28/06/2024,26,Bukoba,10.0,Male,5-14,Recovered,No,Well,350000,Refugee camp
+KAG0178,06/07/2024,27,Bukoba,,Male,Unknown,Unknown,Yes,River,350000,
+KAG0251,25/05/2024,21,Karagwe,,Female,Unknown,Recovered,No,Well,200000,Fishing community
+KAG0519,09/07/2024,28,Bukoba,63.0,Female,60+,Recovered,No,Piped,350000,Fishing community
+KAG0200,05/08/2024,32,Ngara,56.0,female,15-59,Recovered,No,Well,240000,Rural household
+KAG0007,21/06/2024,25,Muleba,48.0,M,15-59,Recovered,Yes,Piped,260000,
+KAG0355,05/08/2024,32,Karagwe,83.0,Male,60+,Recovered,No,River,200000,Rural household
+KAG0425,20/06/2024,25,Muleba,62.0,M,60+,Death,Yes,River,260000,
+KAG0262,30/05/2024,22,Bukoba,83.0,Female,60+,Recovered,Yes,River,350000,Urban
+KAG0248,08/07/2024,28,Bukoba,40.0,female,15-59,Recovered,Yes,Piped,350000,Fishing community
+KAG0317,04/06/2024,23,Ngara,55.0,male,15-59,Recovered,Yes,River,240000,
+KAG0502,04/07/2024,27,Muleba,24.0,Female,15-59,Recovered,Yes,Piped,260000,
+KAG0056,31/05/2024,22,Karagwe,25.0,female,15-59,Recovered,Yes,Well,200000,
+KAG0471,18/06/2024,25,Muleba,20.0,M,15-59,Recovered,No,Well,260000,
+KAG0500,05/06/2024,23,Ngara,33.0,female,15-59,Unknown,Yes,Piped,240000,Urban
+KAG0073,26/06/2024,26,Missenyi,59.0,Male,15-59,Recovered,Yes,River,180000,
+KAG0441,04/07/2024,27,Muleba,64.0,M,60+,Unknown,Yes,Well,260000,
+KAG0541,21/05/2024,21,Karagwe,49.0,M,15-59,Recovered,No,Piped,200000,
+KAG0226,25/05/2024,21,Ngara,46.0,Female,15-59,Recovered,Yes,Piped,240000,Fishing community
+KAG0313,10/06/2024,24,Bukoba,26.0,Male,15-59,Recovered,Yes,Well,350000,
+KAG0003,09/07/2024,28,Ngara,67.0,Female,60+,Recovered,Yes,Well,240000,
+KAG0389,12/07/2024,28,Karagwe,11.0,Male,5-14,Recovered,No,Well,200000,
+KAG0186,12/06/2024,24,Muleba,48.0,Male,15-59,Recovered,Yes,Well,260000,Fishing community
+KAG0011,06/07/2024,27,Ngara,68.0,male,60+,Recovered,Yes,Piped,240000,Fishing community
+KAG0164,30/06/2024,26,Bukoba,57.0,male,15-59,Recovered,No,Unknown,350000,Rural household
+KAG0071,28/05/2024,22,Bukoba,25.0,Male,15-59,Recovered,No,River,350000,
+KAG0287,14/07/2024,28,Bukoba,9.0,M,5-14,Death,No,River,350000,
+KAG0080,13/06/2024,24,Missenyi,83.0,Female,60+,Recovered,Yes,River,180000,Urban
+KAG0396,15/06/2024,24,Karagwe,20.0,Male,15-59,Recovered,No,Unknown,200000,Urban
+KAG0397,16/05/2024,20,Bukoba,69.0,female,60+,Recovered,Yes,Well,350000,
+KAG0470,24/06/2024,26,Karagwe,68.0,M,60+,Recovered,Yes,Well,200000,Urban
+KAG0212,16/06/2024,24,Missenyi,71.0,Female,60+,Recovered,Yes,Well,180000,Urban
+KAG0434,10/07/2024,28,Ngara,70.0,Male,60+,Recovered,Yes,Piped,240000,
+KAG0515,26/07/2024,30,Bukoba,50.0,Male,15-59,Recovered,Yes,Well,350000,
+KAG0278,04/07/2024,27,Bukoba,5.0,M,5-14,Recovered,Yes,River,350000,
+KAG0159,03/07/2024,27,Ngara,8.0,female,5-14,Recovered,No,Well,240000,Refugee camp
+KAG0432,27/06/2024,26,Ngara,11.0,Female,5-14,Recovered,Yes,Unknown,240000,Rural household
+KAG0077,24/06/2024,26,Karagwe,15.0,Female,15-59,Recovered,No,Well,200000,Rural household
+KAG0298,20/06/2024,25,Bukoba,72.0,male,60+,Recovered,Yes,River,350000,
+KAG0368,14/05/2024,20,Missenyi,24.0,male,15-59,Recovered,No,Well,180000,
+KAG0404,05/07/2024,27,Bukoba,33.0,Female,15-59,Recovered,Yes,Well,350000,Refugee camp
+KAG0084,14/07/2024,28,Karagwe,56.0,Male,15-59,Death,No,River,200000,
+KAG0138,09/06/2024,23,Ngara,85.0,Male,60+,Recovered,No,Well,240000,Fishing community
+KAG0427,23/05/2024,21,Missenyi,8.0,Male,5-14,Recovered,No,Piped,180000,
+KAG0280,08/07/2024,28,Bukoba,43.0,Female,15-59,Recovered,Yes,Piped,350000,Rural household
+KAG0031,29/05/2024,22,Missenyi,75.0,Female,60+,Recovered,Yes,Well,180000,
+KAG0478,22/05/2024,21,Bukoba,5.0,Female,5-14,Recovered,Yes,River,350000,
+KAG0399,01/07/2024,27,Muleba,20.0,Female,15-59,Recovered,Yes,Well,260000,
+KAG0326,21/06/2024,25,Muleba,44.0,M,15-59,Recovered,Yes,River,260000,Rural household
+KAG0193,29/07/2024,31,Ngara,12.0,Male,5-14,Recovered,Yes,Piped,240000,
+KAG0166,31/05/2024,22,Karagwe,84.0,Female,60+,Recovered,No,River,200000,Rural household
+KAG0010,11/06/2024,24,Bukoba,75.0,female,60+,Recovered,No,Piped,350000,Fishing community
+KAG0536,05/06/2024,23,Karagwe,47.0,Female,15-59,Recovered,Yes,River,200000,
+KAG0276,31/05/2024,22,Missenyi,16.0,Male,15-59,Recovered,Yes,River,180000,Refugee camp
+KAG0535,02/06/2024,22,Muleba,45.0,male,15-59,Recovered,Yes,Unknown,260000,
+KAG0463,13/07/2024,28,Ngara,1.0,M,Under 5,Recovered,No,River,240000,Fishing community
+KAG0381,23/05/2024,21,Muleba,60.0,Female,60+,Recovered,Yes,Piped,260000,
+KAG0258,13/06/2024,24,Karagwe,23.0,female,15-59,Recovered,No,Well,200000,
+KAG0342,04/07/2024,27,Bukoba,54.0,female,15-59,Recovered,No,River,350000,
+KAG0230,03/07/2024,27,Missenyi,71.0,Male,60+,Recovered,No,Well,180000,Urban
+KAG0085,10/06/2024,24,Muleba,19.0,Male,15-59,Recovered,Yes,River,260000,
+KAG0074,15/06/2024,24,Missenyi,10.0,Female,5-14,Recovered,Yes,Well,180000,Fishing community
+KAG0319,08/06/2024,23,Bukoba,77.0,M,60+,Recovered,Yes,River,350000,
+KAG0249,18/07/2024,29,Bukoba,47.0,Male,15-59,Recovered,Yes,River,350000,
+KAG0079,01/07/2024,27,Muleba,48.0,female,15-59,Recovered,No,River,260000,
+KAG0491,12/07/2024,28,Ngara,66.0,Female,60+,Recovered,No,River,240000,Rural household
+KAG0149,08/07/2024,28,Muleba,49.0,Female,15-59,Recovered,Yes,Well,260000,
+KAG0232,18/06/2024,25,Ngara,49.0,Female,15-59,Recovered,Yes,River,240000,Rural household
+KAG0083,26/06/2024,26,Ngara,37.0,M,15-59,Unknown,No,Unknown,240000,
+KAG0445,10/06/2024,24,Bukoba,52.0,Female,15-59,Recovered,No,Well,350000,
+KAG0076,29/05/2024,22,Missenyi,66.0,M,60+,Recovered,No,Unknown,180000,Refugee camp
+KAG0173,15/06/2024,24,Muleba,80.0,male,60+,Recovered,Yes,River,260000,Fishing community
+KAG0321,08/07/2024,28,Bukoba,54.0,Male,15-59,Recovered,Yes,Unknown,350000,
+KAG0069,21/06/2024,25,Bukoba,34.0,Male,15-59,Unknown,Yes,River,350000,Urban
+KAG0534,30/05/2024,22,Muleba,35.0,Male,15-59,Recovered,Yes,River,260000,
+KAG0064,25/06/2024,26,Muleba,64.0,female,60+,Recovered,Yes,Well,260000,Urban
+KAG0333,18/06/2024,25,Missenyi,33.0,M,15-59,Recovered,No,Unknown,180000,Fishing community
+KAG0105,27/07/2024,30,Bukoba,45.0,M,15-59,Recovered,Yes,Well,350000,
+KAG0087,02/07/2024,27,Missenyi,15.0,male,15-59,Recovered,Yes,River,180000,
+KAG0532,08/07/2024,28,Bukoba,32.0,female,15-59,Recovered,Yes,Well,350000,Refugee camp
+KAG0034,29/05/2024,22,Bukoba,77.0,M,60+,Recovered,No,Well,350000,
+KAG0504,13/05/2024,20,Bukoba,47.0,Female,15-59,Recovered,Yes,River,350000,
+KAG0343,09/07/2024,28,Ngara,56.0,Male,15-59,Recovered,Yes,Piped,240000,Fishing community
+KAG0001,13/05/2024,20,Bukoba,13.0,Female,5-14,Recovered,Yes,Well,350000,
+KAG0012,13/07/2024,28,Missenyi,57.0,female,15-59,Recovered,Yes,River,180000,
+KAG0273,07/06/2024,23,Karagwe,29.0,Female,15-59,Recovered,No,Well,200000,
+KAG0023,05/08/2024,32,Missenyi,51.0,Male,15-59,Recovered,Yes,Well,180000,Urban
+KAG0454,28/06/2024,26,Missenyi,61.0,Female,60+,Recovered,Yes,Well,180000,
+KAG0308,07/06/2024,23,Muleba,71.0,female,60+,Recovered,No,River,260000,
+KAG0090,02/07/2024,27,Bukoba,73.0,male,60+,Recovered,No,Piped,350000,
+KAG0118,25/06/2024,26,Bukoba,51.0,Male,15-59,Recovered,Yes,Well,350000,Urban
+KAG0132,21/06/2024,25,Muleba,42.0,Male,15-59,Unknown,Yes,Well,260000,
+KAG0141,12/07/2024,28,Muleba,14.0,Male,5-14,Recovered,Yes,Well,260000,Urban
+KAG0102,10/07/2024,28,Ngara,32.0,Male,15-59,Recovered,Yes,River,240000,
+KAG0150,26/07/2024,30,Muleba,77.0,male,60+,Recovered,No,Unknown,260000,
+KAG0245,05/07/2024,27,Karagwe,67.0,Female,60+,Recovered,Yes,River,200000,Rural household
+KAG0019,20/06/2024,25,Bukoba,74.0,male,60+,Recovered,Yes,Unknown,350000,
+KAG0210,30/06/2024,26,Bukoba,53.0,Female,15-59,Recovered,No,Well,350000,
+KAG0154,21/05/2024,21,Bukoba,83.0,Female,60+,Recovered,Yes,River,350000,
+KAG0016,17/06/2024,25,Karagwe,19.0,Male,15-59,Recovered,No,Well,200000,Rural household
+KAG0332,29/06/2024,26,Missenyi,44.0,M,15-59,Recovered,No,Well,180000,Rural household
+KAG0040,04/07/2024,27,Muleba,4.0,Female,Under 5,Recovered,Yes,River,260000,Fishing community
+KAG0055,07/06/2024,23,Karagwe,68.0,Female,60+,Recovered,Yes,River,200000,
+KAG0156,13/07/2024,28,Karagwe,15.0,M,15-59,Recovered,Yes,Piped,200000,
+KAG0047,11/06/2024,24,Ngara,81.0,female,60+,Recovered,Yes,Unknown,240000,Rural household
+KAG0094,05/08/2024,32,Karagwe,41.0,male,15-59,Recovered,Yes,River,200000,Fishing community
+KAG0337,18/07/2024,29,Muleba,37.0,Female,15-59,Recovered,No,Piped,260000,
+KAG0306,07/07/2024,27,Bukoba,46.0,M,15-59,Recovered,No,Well,350000,Refugee camp
+KAG0290,19/06/2024,25,Ngara,47.0,Female,15-59,Recovered,Yes,Unknown,240000,
+KAG0239,10/06/2024,24,Missenyi,41.0,Male,15-59,Recovered,Yes,River,180000,
+KAG0291,21/06/2024,25,Karagwe,12.0,female,5-14,Recovered,No,Well,200000,
+KAG0403,07/06/2024,23,Karagwe,57.0,M,15-59,Recovered,No,River,200000,
+KAG0221,28/06/2024,26,Missenyi,71.0,M,60+,Recovered,Yes,Well,180000,
+KAG0363,21/06/2024,25,Muleba,58.0,Male,15-59,Recovered,Yes,Unknown,260000,Rural household
+KAG0366,09/07/2024,28,Karagwe,11.0,Female,5-14,Death,No,River,200000,
+KAG0339,23/06/2024,25,Muleba,65.0,Male,60+,Recovered,Yes,Unknown,260000,Fishing community
+KAG0229,22/06/2024,25,Muleba,65.0,M,60+,Recovered,No,River,260000,Fishing community
+KAG0209,23/06/2024,25,Karagwe,16.0,Male,15-59,Unknown,Yes,Piped,200000,
+KAG0421,15/07/2024,29,Missenyi,48.0,Female,15-59,Recovered,Yes,Unknown,180000,Rural household
+KAG0507,16/06/2024,24,Bukoba,79.0,Female,60+,Recovered,No,Unknown,350000,
+KAG0001,13/05/2024,20,Bukoba,13.0,Female,5-14,Recovered,Yes,Well,350000,
+KAG0175,20/07/2024,29,Missenyi,53.0,Female,15-59,Recovered,No,Unknown,180000,
+KAG0395,08/06/2024,23,Karagwe,57.0,Male,15-59,Recovered,No,Well,200000,Fishing community
+KAG0070,22/06/2024,25,Bukoba,55.0,Male,15-59,Recovered,Yes,Well,350000,
+KAG0302,21/05/2024,21,Muleba,65.0,M,60+,Recovered,Yes,Piped,260000,
+KAG0185,16/06/2024,24,Bukoba,33.0,Male,15-59,Recovered,Yes,Well,350000,
+KAG0133,02/06/2024,22,Muleba,20.0,male,15-59,Unknown,No,Well,260000,Fishing community
+KAG0174,12/07/2024,28,Missenyi,51.0,Female,15-59,Recovered,Yes,Well,180000,
+KAG0125,22/07/2024,30,Missenyi,78.0,Male,60+,Recovered,Yes,Well,180000,
+KAG0480,05/07/2024,27,Bukoba,39.0,male,15-59,Recovered,Yes,Unknown,350000,Rural household
+KAG0529,13/07/2024,28,Karagwe,47.0,female,15-59,Recovered,Yes,Piped,200000,
+KAG0168,20/07/2024,29,Muleba,76.0,M,60+,Unknown,Yes,River,260000,
+KAG0501,29/07/2024,31,Bukoba,15.0,M,15-59,Recovered,Yes,River,350000,
+KAG0370,08/06/2024,23,Bukoba,7.0,Male,5-14,Recovered,No,Well,350000,Refugee camp
+KAG0303,06/07/2024,27,Muleba,84.0,Male,60+,Recovered,No,Piped,260000,Rural household
+KAG0495,29/06/2024,26,Karagwe,75.0,Female,60+,Recovered,Yes,Unknown,200000,
+KAG0223,29/05/2024,22,Muleba,,Male,Unknown,Recovered,No,River,260000,Fishing community
+KAG0382,14/06/2024,24,Missenyi,83.0,Male,60+,Recovered,Yes,Piped,180000,Refugee camp
+KAG0281,05/08/2024,32,Missenyi,66.0,Male,60+,Recovered,Yes,Piped,180000,
+KAG0384,29/06/2024,26,Bukoba,44.0,Female,15-59,Recovered,No,Piped,350000,Urban
+KAG0442,18/07/2024,29,Karagwe,9.0,male,5-14,Recovered,Yes,Piped,200000,
+KAG0020,22/06/2024,25,Missenyi,15.0,Female,15-59,Death,Yes,River,180000,
+KAG0378,02/07/2024,27,Muleba,48.0,Male,15-59,Recovered,Yes,Unknown,260000,
+KAG0057,29/06/2024,26,Ngara,8.0,Male,5-14,Recovered,No,Well,240000,
+KAG0356,01/07/2024,27,Missenyi,73.0,Male,60+,Recovered,No,Piped,180000,
+KAG0279,28/06/2024,26,Bukoba,80.0,Male,60+,Recovered,Yes,Unknown,350000,Refugee camp
+KAG0377,14/06/2024,24,Bukoba,8.0,Male,5-14,Recovered,Yes,Unknown,350000,
+KAG0451,23/07/2024,30,Ngara,69.0,Female,60+,Recovered,Yes,Well,240000,
+KAG0521,18/07/2024,29,Bukoba,12.0,M,5-14,Unknown,Yes,Piped,350000,
+KAG0484,01/07/2024,27,Ngara,59.0,Male,15-59,Recovered,Yes,Well,240000,
+KAG0183,23/06/2024,25,Missenyi,62.0,female,60+,Recovered,No,Unknown,180000,
+KAG0026,07/07/2024,27,Ngara,3.0,Female,Under 5,Recovered,Yes,Well,240000,Fishing community
+KAG0288,12/06/2024,24,Muleba,16.0,Male,15-59,Recovered,Yes,Piped,260000,
+KAG0043,28/06/2024,26,Bukoba,6.0,Female,5-14,Recovered,Yes,Well,350000,Urban
+KAG0347,29/07/2024,31,Missenyi,78.0,Male,60+,Recovered,No,Well,180000,
+KAG0335,02/06/2024,22,Bukoba,41.0,Female,15-59,Recovered,No,Well,350000,
+KAG0196,10/07/2024,28,Bukoba,35.0,Female,15-59,Recovered,Yes,Well,350000,
+KAG0205,07/07/2024,27,Muleba,15.0,Female,15-59,Death,Yes,River,260000,Refugee camp
+KAG0503,13/07/2024,28,Bukoba,34.0,Male,15-59,Recovered,No,Unknown,350000,
+KAG0155,26/07/2024,30,Karagwe,27.0,Male,15-59,Recovered,Yes,Well,200000,
+KAG0127,23/05/2024,21,Bukoba,21.0,Male,15-59,Unknown,Yes,River,350000,
+KAG0285,18/06/2024,25,Bukoba,53.0,Male,15-59,Recovered,Yes,River,350000,Fishing community
+KAG0372,14/06/2024,24,Bukoba,23.0,Female,15-59,Recovered,Yes,River,350000,
+KAG0032,25/06/2024,26,Missenyi,48.0,female,15-59,Recovered,Yes,River,180000,
+KAG0114,14/06/2024,24,Karagwe,63.0,Male,60+,Recovered,Yes,Unknown,200000,
+KAG0448,11/06/2024,24,Muleba,,male,Unknown,Recovered,Yes,Well,260000,
+KAG0477,01/06/2024,22,Karagwe,56.0,Female,15-59,Recovered,No,Piped,200000,
+KAG0391,09/06/2024,23,Bukoba,48.0,Female,15-59,Unknown,Yes,Well,350000,
+KAG0058,09/06/2024,23,Bukoba,85.0,Male,60+,Recovered,Yes,Piped,350000,
+KAG0246,01/07/2024,27,Ngara,73.0,Male,60+,Recovered,No,Piped,240000,
+KAG0025,10/06/2024,24,Bukoba,23.0,Male,15-59,Unknown,Yes,River,350000,
+KAG0018,23/06/2024,25,Bukoba,41.0,Female,15-59,Recovered,No,Well,350000,Refugee camp
+KAG0387,30/05/2024,22,Bukoba,74.0,male,60+,Recovered,No,Well,350000,Rural household
+KAG0067,21/07/2024,29,Muleba,3.0,Female,Under 5,Recovered,Yes,River,260000,
+KAG0443,22/05/2024,21,Bukoba,28.0,Male,15-59,Recovered,Yes,Well,350000,
+KAG0506,14/07/2024,28,Karagwe,,male,Unknown,Recovered,Yes,River,200000,Rural household
+KAG0353,30/07/2024,31,Karagwe,64.0,Male,60+,Recovered,Yes,River,200000,
+KAG0520,13/05/2024,20,Bukoba,53.0,M,15-59,Recovered,Yes,Unknown,350000,Rural household
+KAG0095,27/05/2024,22,Karagwe,6.0,Female,5-14,Recovered,Yes,River,200000,
+KAG0181,15/06/2024,24,Karagwe,27.0,Female,15-59,Recovered,Yes,Well,200000,Refugee camp
+KAG0517,20/05/2024,21,Missenyi,28.0,M,15-59,Unknown,Yes,Well,180000,Refugee camp
+KAG0282,05/07/2024,27,Muleba,68.0,Male,60+,Recovered,No,Well,260000,
+KAG0024,02/07/2024,27,Missenyi,70.0,M,60+,Recovered,No,River,180000,
+KAG0275,12/06/2024,24,Bukoba,14.0,Male,5-14,Recovered,Yes,Piped,350000,
+KAG0297,26/05/2024,21,Karagwe,8.0,Male,5-14,Recovered,Yes,Well,200000,Fishing community
+KAG0256,11/06/2024,24,Bukoba,21.0,M,15-59,Recovered,Yes,River,350000,
+KAG0006,11/07/2024,28,Muleba,64.0,Male,60+,Recovered,No,Well,260000,
+KAG0117,05/07/2024,27,Bukoba,,Male,Unknown,Recovered,No,Unknown,350000,
+KAG0046,26/06/2024,26,Ngara,1.0,Male,Under 5,Recovered,Yes,River,240000,
+KAG0219,13/06/2024,24,Bukoba,64.0,Female,60+,Recovered,No,River,350000,
+KAG0523,16/06/2024,24,Missenyi,14.0,Female,5-14,Recovered,Yes,Well,180000,Rural household
+KAG0017,03/07/2024,27,Muleba,57.0,female,15-59,Recovered,No,Piped,260000,
+KAG0049,11/07/2024,28,Muleba,2.0,Female,Under 5,Recovered,Yes,Well,260000,
+KAG0487,02/06/2024,22,Missenyi,1.0,Female,Under 5,Recovered,No,River,180000,
+KAG0408,19/06/2024,25,Ngara,68.0,Male,60+,Recovered,Yes,River,240000,Rural household
+KAG0004,12/07/2024,28,Missenyi,11.0,M,5-14,Recovered,Yes,Well,180000,
+KAG0468,18/06/2024,25,Karagwe,28.0,M,15-59,Recovered,Yes,Well,200000,Urban
+KAG0235,25/06/2024,26,Missenyi,42.0,M,15-59,Recovered,Yes,River,180000,
+KAG0061,26/06/2024,26,Bukoba,,M,Unknown,Recovered,Yes,Piped,350000,
+KAG0197,18/06/2024,25,Karagwe,39.0,female,15-59,Recovered,Yes,Unknown,200000,
+KAG0527,30/06/2024,26,Karagwe,77.0,Male,60+,Recovered,Yes,River,200000,
+KAG0111,29/06/2024,26,Bukoba,71.0,Male,60+,Recovered,No,River,350000,
+KAG0364,24/06/2024,26,Ngara,73.0,Male,60+,Recovered,Yes,Well,240000,Urban
+KAG0299,19/07/2024,29,Bukoba,41.0,M,15-59,Recovered,Yes,Well,350000,
+KAG0030,16/07/2024,29,Bukoba,,male,Unknown,Recovered,Yes,River,350000,Refugee camp
+KAG0236,26/07/2024,30,Ngara,53.0,Male,15-59,Recovered,Yes,River,240000,
+KAG0458,20/06/2024,25,Karagwe,57.0,Male,15-59,Recovered,Yes,Well,200000,Fishing community
+KAG0027,30/07/2024,31,Muleba,46.0,Male,15-59,Recovered,Yes,Well,260000,Fishing community
+KAG0008,28/06/2024,26,Karagwe,45.0,Female,15-59,Recovered,Yes,Piped,200000,Fishing community
+KAG0182,28/06/2024,26,Bukoba,,Male,Unknown,Recovered,Yes,River,350000,
+KAG0051,04/07/2024,27,Muleba,52.0,M,15-59,Recovered,Yes,Unknown,260000,
+KAG0109,22/07/2024,30,Muleba,76.0,male,60+,Recovered,Yes,River,260000,
+KAG0038,29/06/2024,26,Bukoba,1.0,Male,Under 5,Unknown,Yes,River,350000,
+KAG0158,16/06/2024,24,Bukoba,85.0,Female,60+,Recovered,Yes,Well,350000,
+KAG0522,25/06/2024,26,Missenyi,33.0,female,15-59,Recovered,No,Unknown,180000,
+KAG0119,28/06/2024,26,Karagwe,28.0,Male,15-59,Death,Yes,Piped,200000,Fishing community
+KAG0409,03/07/2024,27,Bukoba,27.0,Male,15-59,Recovered,No,River,350000,Fishing community
+KAG0115,17/06/2024,25,Muleba,35.0,Female,15-59,Recovered,No,Well,260000,Refugee camp
+KAG0537,12/07/2024,28,Bukoba,25.0,Male,15-59,Recovered,No,Well,350000,
+KAG0204,15/06/2024,24,Ngara,17.0,Male,15-59,Unknown,Yes,River,240000,
+KAG0176,24/07/2024,30,Ngara,32.0,Male,15-59,Recovered,Yes,Well,240000,Refugee camp
+KAG0238,03/07/2024,27,Missenyi,69.0,male,60+,Recovered,No,River,180000,
+KAG0272,08/06/2024,23,Muleba,83.0,female,60+,Recovered,No,Piped,260000,
+KAG0145,14/07/2024,28,Ngara,8.0,female,5-14,Recovered,No,River,240000,Urban
+KAG0195,18/07/2024,29,Muleba,43.0,Male,15-59,Recovered,Yes,River,260000,
+KAG0423,23/06/2024,25,Karagwe,21.0,Female,15-59,Recovered,Yes,Unknown,200000,Urban
+KAG0010,11/06/2024,24,Bukoba,75.0,female,60+,Recovered,No,Piped,350000,Fishing community
+KAG0250,09/06/2024,23,Karagwe,74.0,M,60+,Recovered,Yes,Well,200000,Fishing community
+KAG0291,21/06/2024,25,Karagwe,12.0,female,5-14,Recovered,No,Well,200000,
+KAG0417,01/07/2024,27,Missenyi,52.0,male,15-59,Recovered,Yes,Unknown,180000,Fishing community
+KAG0509,28/06/2024,26,Muleba,72.0,Female,60+,Recovered,Yes,River,260000,
+KAG0142,05/07/2024,27,Missenyi,35.0,Male,15-59,Recovered,Yes,River,180000,Rural household
+KAG0430,13/07/2024,28,Bukoba,37.0,Female,15-59,Recovered,No,Piped,350000,Fishing community
+KAG0068,17/06/2024,25,Missenyi,72.0,Female,60+,Death,No,Unknown,180000,
+KAG0490,07/07/2024,27,Bukoba,38.0,male,15-59,Recovered,No,Well,350000,Urban
+KAG0228,21/06/2024,25,Muleba,30.0,Male,15-59,Recovered,Yes,Well,260000,
+KAG0169,31/05/2024,22,Ngara,53.0,Male,15-59,Recovered,Yes,River,240000,
+KAG0189,07/06/2024,23,Missenyi,74.0,male,60+,Recovered,Yes,Well,180000,Refugee camp
+KAG0269,11/06/2024,24,Missenyi,59.0,Male,15-59,Recovered,No,Well,180000,
+KAG0489,10/06/2024,24,Missenyi,76.0,Female,60+,Recovered,No,River,180000,
+KAG0266,29/06/2024,26,Karagwe,32.0,female,15-59,Recovered,Yes,Piped,200000,Urban
+KAG0194,23/07/2024,30,Muleba,23.0,Male,15-59,Recovered,Yes,Piped,260000,
+KAG0082,27/06/2024,26,Missenyi,43.0,female,15-59,Recovered,Yes,Piped,180000,Rural household
+KAG0110,21/05/2024,21,Missenyi,83.0,M,60+,Recovered,Yes,Unknown,180000,
+KAG0429,12/06/2024,24,Ngara,47.0,Male,15-59,Recovered,No,River,240000,
+KAG0146,14/06/2024,24,Bukoba,27.0,Male,15-59,Recovered,Yes,Piped,350000,Rural household
+KAG0093,05/08/2024,32,Muleba,33.0,Male,15-59,Unknown,Yes,Well,260000,
+KAG0153,12/07/2024,28,Karagwe,21.0,Female,15-59,Unknown,Yes,Unknown,200000,
+KAG0465,30/06/2024,26,Bukoba,64.0,Male,60+,Recovered,Yes,Well,350000,
+KAG0450,25/06/2024,26,Karagwe,13.0,male,5-14,Recovered,Yes,Piped,200000,
+KAG0330,12/06/2024,24,Muleba,,Male,Unknown,Recovered,Yes,River,260000,
+KAG0466,22/06/2024,25,Muleba,17.0,Female,15-59,Recovered,No,Well,260000,Refugee camp
+KAG0416,22/05/2024,21,Missenyi,85.0,Male,60+,Recovered,Yes,Well,180000,Refugee camp
+KAG0526,24/07/2024,30,Bukoba,81.0,Male,60+,Unknown,Yes,Piped,350000,Urban
+KAG0104,31/07/2024,31,Missenyi,81.0,Female,60+,Unknown,Yes,River,180000,
+KAG0324,02/07/2024,27,Karagwe,75.0,female,60+,Recovered,No,River,200000,
+KAG0075,20/06/2024,25,Ngara,39.0,Male,15-59,Recovered,No,Unknown,240000,
+KAG0540,26/06/2024,26,Muleba,37.0,Female,15-59,Recovered,No,Well,260000,
+KAG0525,28/06/2024,26,Karagwe,52.0,Female,15-59,Recovered,Yes,Well,200000,
+KAG0120,16/06/2024,24,Bukoba,22.0,M,15-59,Recovered,Yes,River,350000,
+KAG0320,22/07/2024,30,Missenyi,8.0,Female,5-14,Recovered,No,Well,180000,Rural household
+KAG0361,10/07/2024,28,Karagwe,50.0,Male,15-59,Recovered,Yes,Well,200000,
+KAG0405,17/06/2024,25,Missenyi,18.0,Male,15-59,Recovered,Yes,Piped,180000,Refugee camp
+KAG0457,19/05/2024,20,Ngara,32.0,Male,15-59,Unknown,Yes,Piped,240000,Urban
+KAG0292,19/06/2024,25,Missenyi,61.0,Female,60+,Recovered,Yes,Well,180000,Urban
+KAG0365,10/06/2024,24,Muleba,19.0,Female,15-59,Recovered,No,Piped,260000,
+KAG0336,09/06/2024,23,Missenyi,63.0,Male,60+,Recovered,Yes,Piped,180000,Refugee camp
+KAG0439,24/05/2024,21,Missenyi,11.0,Male,5-14,Recovered,No,River,180000,Rural household
+KAG0312,23/06/2024,25,Bukoba,77.0,female,60+,Recovered,Yes,River,350000,
+KAG0037,09/07/2024,28,Muleba,7.0,Female,5-14,Recovered,No,Piped,260000,
+KAG0140,25/07/2024,30,Missenyi,10.0,male,5-14,Death,Yes,River,180000,
+KAG0254,22/06/2024,25,Ngara,67.0,male,60+,Recovered,Yes,Well,240000,Fishing community
+KAG0323,09/06/2024,23,Bukoba,11.0,female,5-14,Recovered,No,Well,350000,
+KAG0060,29/06/2024,26,Bukoba,35.0,Female,15-59,Recovered,No,Well,350000,
+KAG0112,18/07/2024,29,Ngara,57.0,Male,15-59,Recovered,Yes,Well,240000,
+KAG0300,03/06/2024,23,Muleba,41.0,female,15-59,Recovered,Yes,River,260000,Fishing community
+KAG0413,19/06/2024,25,Bukoba,62.0,male,60+,Recovered,No,Unknown,350000,
+KAG0263,05/08/2024,32,Muleba,65.0,Female,60+,Recovered,No,River,260000,
+KAG0412,11/06/2024,24,Bukoba,70.0,Female,60+,Recovered,No,River,350000,
+KAG0151,27/07/2024,30,Muleba,,Male,Unknown,Recovered,Yes,Well,260000,Rural household
+KAG0267,18/06/2024,25,Muleba,1.0,Male,Under 5,Recovered,Yes,Well,260000,
+KAG0437,01/07/2024,27,Karagwe,81.0,Male,60+,Recovered,No,Unknown,200000,Urban
+KAG0039,10/06/2024,24,Karagwe,35.0,Female,15-59,Recovered,No,Piped,200000,
+KAG0358,25/06/2024,26,Ngara,37.0,Female,15-59,Recovered,No,River,240000,
+KAG0199,30/06/2024,26,Missenyi,43.0,Male,15-59,Recovered,Yes,River,180000,
+KAG0305,30/05/2024,22,Missenyi,72.0,Female,60+,Recovered,No,Piped,180000,
+KAG0147,16/06/2024,24,Missenyi,,Female,Unknown,Recovered,Yes,Unknown,180000,Refugee camp
+KAG0449,27/06/2024,26,Karagwe,68.0,Female,60+,Recovered,Yes,Piped,200000,
+KAG0148,04/07/2024,27,Bukoba,2.0,Female,Under 5,Death,Yes,Well,350000,
+KAG0349,07/07/2024,27,Missenyi,61.0,Male,60+,Recovered,Yes,Unknown,180000,Refugee camp
+KAG0325,21/07/2024,29,Bukoba,14.0,Male,5-14,Death,Yes,Well,350000,Urban
+KAG0124,18/06/2024,25,Bukoba,6.0,female,5-14,Recovered,No,River,350000,
+KAG0422,11/06/2024,24,Bukoba,51.0,Male,15-59,Recovered,Yes,Well,350000,Fishing community
+KAG0097,13/06/2024,24,Karagwe,57.0,Female,15-59,Recovered,Yes,Unknown,200000,
+KAG0144,19/07/2024,29,Karagwe,45.0,female,15-59,Unknown,No,River,200000,
+KAG0240,07/06/2024,23,Missenyi,67.0,Female,60+,Recovered,Yes,Well,180000,
+KAG0311,01/07/2024,27,Karagwe,44.0,female,15-59,Recovered,No,River,200000,Rural household
+KAG0098,05/06/2024,23,Ngara,45.0,Female,15-59,Unknown,Yes,Piped,240000,
+KAG0452,02/07/2024,27,Bukoba,62.0,Male,60+,Recovered,No,Well,350000,
+KAG0294,17/06/2024,25,Muleba,33.0,male,15-59,Death,No,Piped,260000,Urban
+KAG0401,13/07/2024,28,Bukoba,10.0,Female,5-14,Recovered,Yes,River,350000,Fishing community
+KAG0123,10/06/2024,24,Bukoba,27.0,Male,15-59,Unknown,Yes,Piped,350000,
+KAG0184,11/07/2024,28,Bukoba,78.0,female,60+,Recovered,No,River,350000,
+KAG0203,10/07/2024,28,Karagwe,20.0,Male,15-59,Recovered,Yes,Well,200000,
+KAG0247,29/06/2024,26,Missenyi,63.0,female,60+,Recovered,No,River,180000,
+KAG0357,13/07/2024,28,Bukoba,30.0,female,15-59,Recovered,Yes,Piped,350000,Refugee camp
+KAG0530,27/06/2024,26,Ngara,19.0,male,15-59,Recovered,No,Well,240000,Rural household
+KAG0474,05/07/2024,27,Ngara,12.0,Female,5-14,Recovered,Yes,Unknown,240000,
+KAG0341,02/07/2024,27,Missenyi,85.0,Male,60+,Recovered,No,Well,180000,Fishing community
+KAG0453,18/06/2024,25,Ngara,5.0,Male,5-14,Recovered,Yes,River,240000,
+KAG0322,22/06/2024,25,Ngara,63.0,female,60+,Recovered,No,River,240000,Rural household
+KAG0126,13/07/2024,28,Ngara,22.0,M,15-59,Recovered,Yes,River,240000,Urban
+KAG0438,03/07/2024,27,Karagwe,61.0,female,60+,Recovered,Yes,Well,200000,Urban
+KAG0224,06/07/2024,27,Missenyi,77.0,Female,60+,Recovered,Yes,Well,180000,
+KAG0479,26/05/2024,21,Karagwe,56.0,Male,15-59,Recovered,Yes,Well,200000,
+KAG0220,05/08/2024,32,Karagwe,52.0,Female,15-59,Recovered,Yes,Well,200000,
+KAG0130,04/07/2024,27,Ngara,9.0,Male,5-14,Recovered,Yes,Well,240000,Refugee camp
+KAG0481,06/07/2024,27,Karagwe,7.0,Male,5-14,Recovered,Yes,Unknown,200000,
+KAG0375,11/07/2024,28,Karagwe,70.0,Female,60+,Recovered,No,River,200000,Fishing community
+KAG0374,08/06/2024,23,Ngara,17.0,Female,15-59,Recovered,Yes,Well,240000,
+KAG0433,24/06/2024,26,Bukoba,64.0,Female,60+,Recovered,No,River,350000,Refugee camp
+KAG0508,07/07/2024,27,Ngara,47.0,Female,15-59,Recovered,No,Well,240000,
+KAG0406,15/07/2024,29,Missenyi,70.0,female,60+,Recovered,Yes,Well,180000,Fishing community
+KAG0334,13/05/2024,20,Bukoba,16.0,Male,15-59,Recovered,No,Unknown,350000,
+KAG0295,01/06/2024,22,Bukoba,2.0,Female,Under 5,Recovered,No,River,350000,Refugee camp
+KAG0512,08/07/2024,28,Bukoba,66.0,Female,60+,Recovered,No,Well,350000,Fishing community
+KAG0497,20/06/2024,25,Muleba,23.0,Male,15-59,Recovered,No,Well,260000,
+KAG0394,12/07/2024,28,Karagwe,30.0,female,15-59,Recovered,No,Well,200000,Rural household
+KAG0113,01/07/2024,27,Bukoba,70.0,Male,60+,Recovered,Yes,Piped,350000,
+KAG0180,04/07/2024,27,Bukoba,57.0,Female,15-59,Unknown,Yes,Well,350000,
+KAG0350,08/06/2024,23,Karagwe,67.0,Male,60+,Recovered,No,Well,200000,
+KAG0385,19/06/2024,25,Bukoba,39.0,M,15-59,Recovered,Yes,Well,350000,
+KAG0376,07/07/2024,27,Muleba,27.0,Female,15-59,Recovered,Yes,Piped,260000,
+KAG0315,30/06/2024,26,Bukoba,46.0,female,15-59,Recovered,No,Unknown,350000,
+KAG0152,15/06/2024,24,Bukoba,48.0,Female,15-59,Recovered,No,Well,350000,Urban
+KAG0411,21/06/2024,25,Ngara,25.0,Female,15-59,Recovered,No,Well,240000,
+KAG0234,05/06/2024,23,Missenyi,73.0,female,60+,Recovered,Yes,Well,180000,Rural household
+KAG0518,11/07/2024,28,Muleba,38.0,Female,15-59,Recovered,Yes,River,260000,
+KAG0354,21/05/2024,21,Ngara,8.0,female,5-14,Recovered,Yes,Well,240000,
+KAG0165,07/06/2024,23,Bukoba,29.0,male,15-59,Recovered,Yes,River,350000,
+KAG0318,01/07/2024,27,Bukoba,16.0,Male,15-59,Unknown,Yes,Well,350000,Fishing community
+KAG0137,02/07/2024,27,Muleba,26.0,Male,15-59,Recovered,Yes,Well,260000,
+KAG0198,01/07/2024,27,Missenyi,6.0,female,5-14,Recovered,Yes,Well,180000,
+KAG0259,29/06/2024,26,Missenyi,45.0,Male,15-59,Recovered,No,Piped,180000,Rural household
+KAG0233,16/07/2024,29,Karagwe,11.0,male,5-14,Recovered,Yes,River,200000,
+KAG0116,28/06/2024,26,Bukoba,50.0,M,15-59,Recovered,Yes,River,350000,
+KAG0121,25/06/2024,26,Karagwe,42.0,Male,15-59,Recovered,No,Well,200000,Refugee camp
+KAG0400,17/07/2024,29,Missenyi,7.0,male,5-14,Recovered,No,River,180000,Refugee camp
+KAG0225,05/07/2024,27,Ngara,46.0,Male,15-59,Recovered,Yes,Well,240000,
+KAG0524,26/05/2024,21,Karagwe,5.0,Female,5-14,Recovered,No,Well,200000,Rural household
+KAG0383,17/06/2024,25,Muleba,79.0,Male,60+,Recovered,Yes,Well,260000,Rural household
+KAG0348,12/07/2024,28,Bukoba,32.0,male,15-59,Recovered,Yes,River,350000,Rural household
+KAG0128,09/06/2024,23,Missenyi,41.0,Female,15-59,Recovered,Yes,Piped,180000,
+KAG0538,27/06/2024,26,Missenyi,77.0,female,60+,Recovered,No,Piped,180000,Refugee camp
+KAG0286,09/06/2024,23,Missenyi,52.0,female,15-59,Recovered,Yes,River,180000,
+KAG0496,22/06/2024,25,Ngara,44.0,Female,15-59,Recovered,No,Well,240000,
+KAG0472,19/06/2024,25,Bukoba,15.0,Female,15-59,Recovered,Yes,River,350000,
+KAG0108,22/05/2024,21,Missenyi,14.0,Female,5-14,Recovered,Yes,River,180000,Rural household
+KAG0424,16/07/2024,29,Bukoba,73.0,male,60+,Death,No,Well,350000,Refugee camp
+KAG0371,01/06/2024,22,Bukoba,11.0,Female,5-14,Recovered,No,River,350000,Fishing community
+KAG0134,25/05/2024,21,Muleba,56.0,Male,15-59,Unknown,No,Piped,260000,Rural household
+KAG0415,05/08/2024,32,Muleba,4.0,female,Under 5,Recovered,Yes,Piped,260000,
+KAG0045,20/06/2024,25,Bukoba,28.0,Female,15-59,Recovered,No,Piped,350000,
+KAG0170,03/06/2024,23,Missenyi,69.0,male,60+,Recovered,No,Piped,180000,Refugee camp
+KAG0066,07/06/2024,23,Karagwe,4.0,Female,Under 5,Recovered,Yes,River,200000,
+KAG0284,18/06/2024,25,Bukoba,67.0,Female,60+,Recovered,No,Piped,350000,Refugee camp
+KAG0086,26/07/2024,30,Karagwe,,Male,Unknown,Recovered,Yes,Well,200000,
+KAG0243,24/06/2024,26,Muleba,17.0,Female,15-59,Recovered,No,Piped,260000,
+KAG0187,13/06/2024,24,Karagwe,77.0,Female,60+,Recovered,Yes,Well,200000,
+KAG0440,28/05/2024,22,Muleba,32.0,M,15-59,Recovered,Yes,River,260000,Refugee camp
+KAG0160,26/06/2024,26,Missenyi,51.0,M,15-59,Recovered,Yes,Piped,180000,Rural household
+KAG0013,07/06/2024,23,Karagwe,63.0,Male,60+,Recovered,No,River,200000,Fishing community
+KAG0036,12/06/2024,24,Karagwe,,female,Unknown,Recovered,Yes,Well,200000,
+KAG0029,13/06/2024,24,Missenyi,14.0,female,5-14,Recovered,Yes,River,180000,
+KAG0171,25/06/2024,26,Muleba,35.0,Female,15-59,Recovered,Yes,River,260000,Refugee camp
+KAG0143,28/06/2024,26,Ngara,53.0,male,15-59,Recovered,Yes,Well,240000,Urban
+KAG0464,04/07/2024,27,Ngara,11.0,Male,5-14,Recovered,Yes,Piped,240000,
+KAG0482,15/06/2024,24,Bukoba,30.0,Male,15-59,Recovered,Yes,Piped,350000,Fishing community
+KAG0222,24/06/2024,26,Ngara,69.0,Male,60+,Recovered,Yes,Well,240000,Rural household
+KAG0096,24/06/2024,26,Bukoba,68.0,Female,60+,Recovered,No,River,350000,
+KAG0052,13/07/2024,28,Muleba,38.0,female,15-59,Recovered,Yes,River,260000,
+KAG0241,04/07/2024,27,Karagwe,61.0,Male,60+,Recovered,Yes,Well,200000,
+KAG0426,03/07/2024,27,Ngara,69.0,Male,60+,Recovered,No,Well,240000,
+KAG0352,02/06/2024,22,Karagwe,67.0,Male,60+,Recovered,No,River,200000,Refugee camp
+KAG0435,04/07/2024,27,Missenyi,8.0,Male,5-14,Unknown,No,Piped,180000,
+KAG0179,10/07/2024,28,Missenyi,73.0,Female,60+,Recovered,Yes,Piped,180000,
+KAG0447,23/06/2024,25,Muleba,39.0,male,15-59,Recovered,No,Unknown,260000,Fishing community
+KAG0042,29/06/2024,26,Bukoba,51.0,Male,15-59,Recovered,No,Piped,350000,
+KAG0499,22/07/2024,30,Muleba,51.0,Male,15-59,Recovered,No,Piped,260000,Fishing community
+KAG0493,15/05/2024,20,Karagwe,65.0,Female,60+,Recovered,No,Piped,200000,
+KAG0207,19/06/2024,25,Karagwe,55.0,Male,15-59,Recovered,No,Piped,200000,Fishing community
+KAG0393,03/07/2024,27,Bukoba,39.0,Male,15-59,Recovered,No,Piped,350000,Urban
+KAG0283,06/06/2024,23,Bukoba,55.0,Female,15-59,Recovered,Yes,Piped,350000,Fishing community
+KAG0359,03/07/2024,27,Muleba,40.0,M,15-59,Unknown,No,Well,260000,Fishing community
+KAG0398,03/06/2024,23,Bukoba,30.0,Male,15-59,Recovered,Yes,Piped,350000,
+KAG0255,20/05/2024,21,Muleba,85.0,Male,60+,Recovered,Yes,Piped,260000,
+KAG0473,24/07/2024,30,Bukoba,22.0,Female,15-59,Recovered,Yes,River,350000,Rural household
+KAG0005,21/06/2024,25,Ngara,15.0,Male,15-59,Unknown,No,Unknown,240000,Refugee camp
+KAG0257,27/06/2024,26,Missenyi,59.0,Female,15-59,Recovered,Yes,Well,180000,Rural household
+KAG0513,04/06/2024,23,Muleba,6.0,male,5-14,Recovered,Yes,River,260000,
+KAG0101,17/05/2024,20,Missenyi,40.0,Female,15-59,Recovered,Yes,Piped,180000,Rural household
+KAG0227,30/06/2024,26,Muleba,47.0,female,15-59,Recovered,No,Piped,260000,
+KAG0488,13/05/2024,20,Karagwe,56.0,Male,15-59,Death,No,River,200000,Urban
+KAG0214,02/06/2024,22,Missenyi,52.0,Female,15-59,Death,Yes,Well,180000,
+KAG0483,11/06/2024,24,Bukoba,38.0,Female,15-59,Recovered,No,Unknown,350000,
+KAG0172,05/08/2024,32,Karagwe,48.0,M,15-59,Death,Yes,Well,200000,Refugee camp
+KAG0099,06/07/2024,27,Bukoba,12.0,Female,5-14,Recovered,Yes,River,350000,
+KAG0293,17/06/2024,25,Muleba,45.0,Female,15-59,Recovered,No,Piped,260000,
+KAG0216,30/06/2024,26,Karagwe,52.0,female,15-59,Recovered,No,Piped,200000,
+KAG0062,10/06/2024,24,Bukoba,3.0,male,Under 5,Recovered,Yes,Well,350000,
+KAG0407,21/06/2024,25,Missenyi,54.0,Female,15-59,Recovered,Yes,River,180000,Fishing community
+KAG0048,04/08/2024,31,Missenyi,23.0,M,15-59,Recovered,Yes,Well,180000,Urban
+KAG0033,05/06/2024,23,Karagwe,71.0,Male,60+,Recovered,Yes,Piped,200000,
+KAG0418,30/06/2024,26,Muleba,72.0,Female,60+,Recovered,Yes,Well,260000,
+KAG0268,10/07/2024,28,Muleba,3.0,Male,Under 5,Recovered,Yes,Piped,260000,
+KAG0328,22/06/2024,25,Bukoba,22.0,female,15-59,Recovered,No,Piped,350000,
+KAG0201,27/06/2024,26,Bukoba,44.0,female,15-59,Recovered,Yes,Unknown,350000,
+KAG0510,26/06/2024,26,Muleba,9.0,Female,5-14,Recovered,Yes,Well,260000,
+KAG0028,16/07/2024,29,Bukoba,75.0,M,60+,Recovered,Yes,River,350000,Fishing community
+KAG0469,31/05/2024,22,Bukoba,5.0,male,5-14,Recovered,Yes,Piped,350000,
+KAG0231,05/07/2024,27,Missenyi,35.0,Male,15-59,Recovered,No,Piped,180000,
+KAG0261,25/06/2024,26,Ngara,22.0,Male,15-59,Recovered,Yes,Well,240000,Rural household
+KAG0379,23/06/2024,25,Ngara,47.0,Male,15-59,Recovered,No,Well,240000,
+KAG0289,22/07/2024,30,Karagwe,84.0,Male,60+,Recovered,Yes,Piped,200000,Fishing community
+KAG0419,29/06/2024,26,Bukoba,84.0,Female,60+,Recovered,Yes,Unknown,350000,
+KAG0163,29/05/2024,22,Bukoba,47.0,Female,15-59,Recovered,Yes,Well,350000,
+KAG0392,21/06/2024,25,Muleba,72.0,Female,60+,Recovered,No,Well,260000,
+KAG0486,23/06/2024,25,Ngara,50.0,Male,15-59,Recovered,Yes,River,240000,
+KAG0139,26/06/2024,26,Karagwe,10.0,Male,5-14,Recovered,No,Well,200000,
+KAG0063,18/07/2024,29,Missenyi,36.0,male,15-59,Recovered,Yes,River,180000,
+KAG0136,05/07/2024,27,Muleba,56.0,Male,15-59,Recovered,Yes,Well,260000,Fishing community
+KAG0129,15/05/2024,20,Karagwe,55.0,male,15-59,Unknown,No,River,200000,Refugee camp
+KAG0531,06/07/2024,27,Missenyi,80.0,Female,60+,Recovered,Yes,River,180000,Fishing community
+KAG0009,07/07/2024,27,Muleba,64.0,Female,60+,Recovered,Yes,Well,260000,
+KAG0327,09/06/2024,23,Bukoba,49.0,Female,15-59,Recovered,No,River,350000,
+KAG0345,28/06/2024,26,Bukoba,71.0,M,60+,Recovered,Yes,Piped,350000,Fishing community
+KAG0065,27/06/2024,26,Karagwe,60.0,Male,60+,Recovered,Yes,Well,200000,
+KAG0301,23/07/2024,30,Bukoba,55.0,Female,15-59,Recovered,No,Piped,350000,Fishing community
+KAG0015,02/07/2024,27,Ngara,74.0,Female,60+,Recovered,Yes,Well,240000,Urban
+KAG0157,20/06/2024,25,Ngara,18.0,female,15-59,Recovered,Yes,Piped,240000,Refugee camp
+KAG0041,02/06/2024,22,Karagwe,45.0,male,15-59,Recovered,No,Unknown,200000,Fishing community
+KAG0380,12/06/2024,24,Missenyi,51.0,Female,15-59,Recovered,No,Well,180000,Rural household
+KAG0188,26/06/2024,26,Bukoba,20.0,Male,15-59,Recovered,No,River,350000,
+KAG0461,09/06/2024,23,Karagwe,26.0,Male,15-59,Recovered,No,River,200000,
+KAG0217,25/06/2024,26,Ngara,80.0,male,60+,Recovered,Yes,Unknown,240000,
+KAG0410,07/07/2024,27,Muleba,34.0,Male,15-59,Recovered,Yes,Piped,260000,Refugee camp
+KAG0280,08/07/2024,28,Bukoba,43.0,Female,15-59,Recovered,Yes,Piped,350000,Rural household
+KAG0498,15/06/2024,24,Muleba,66.0,Female,60+,Recovered,No,Well,260000,Urban
+KAG0494,15/07/2024,29,Missenyi,22.0,Female,15-59,Recovered,Yes,Well,180000,
+KAG0338,14/07/2024,28,Ngara,70.0,Female,60+,Recovered,Yes,River,240000,
+KAG0237,24/06/2024,26,Bukoba,19.0,Male,15-59,Recovered,Yes,Unknown,350000,
+KAG0208,03/07/2024,27,Muleba,19.0,Male,15-59,Recovered,Yes,Piped,260000,
+KAG0213,01/07/2024,27,Bukoba,19.0,Male,15-59,Recovered,Yes,Well,350000,
+KAG0296,25/07/2024,30,Muleba,29.0,Female,15-59,Recovered,Yes,River,260000,Refugee camp
+KAG0516,04/07/2024,27,Karagwe,82.0,female,60+,Recovered,Yes,Piped,200000,
+KAG0252,11/07/2024,28,Bukoba,71.0,Male,60+,Recovered,No,Well,350000,Refugee camp
+KAG0539,11/06/2024,24,Missenyi,7.0,Male,5-14,Recovered,Yes,Piped,180000,Refugee camp
+KAG0462,25/07/2024,30,Karagwe,48.0,Male,15-59,Recovered,Yes,Well,200000,
+KAG0456,03/07/2024,27,Ngara,45.0,female,15-59,Recovered,Yes,Unknown,240000,
+KAG0179,10/07/2024,28,Missenyi,73.0,Female,60+,Recovered,Yes,Piped,180000,
+KAG0304,13/07/2024,28,Karagwe,20.0,Female,15-59,Recovered,No,Piped,200000,Refugee camp
+KAG0351,03/07/2024,27,Karagwe,10.0,Female,5-14,Recovered,Yes,Well,200000,Fishing community
+KAG0270,05/07/2024,27,Missenyi,41.0,M,15-59,Recovered,No,Unknown,180000,
+KAG0446,21/06/2024,25,Bukoba,24.0,Female,15-59,Recovered,No,Unknown,350000,
+KAG0202,12/07/2024,28,Muleba,63.0,Female,60+,Recovered,No,River,260000,Refugee camp
+KAG0162,19/06/2024,25,Ngara,67.0,female,60+,Recovered,No,Well,240000,Urban
+KAG0044,18/06/2024,25,Muleba,50.0,Male,15-59,Unknown,No,Well,260000,Urban
+KAG0218,10/06/2024,24,Bukoba,19.0,Male,15-59,Recovered,No,Piped,350000,Urban
+KAG0402,09/06/2024,23,Karagwe,73.0,Male,60+,Recovered,Yes,Piped,200000,Fishing community
+KAG0191,10/07/2024,28,Muleba,4.0,male,Under 5,Recovered,No,Well,260000,
+KAG0310,03/06/2024,23,Muleba,21.0,Male,15-59,Recovered,Yes,Piped,260000,Refugee camp
+KAG0260,23/05/2024,21,Bukoba,37.0,M,15-59,Recovered,No,River,350000,Rural household
+KAG0106,14/06/2024,24,Karagwe,50.0,M,15-59,Recovered,No,Well,200000,Rural household
+KAG0054,25/06/2024,26,Muleba,41.0,Female,15-59,Recovered,No,River,260000,
+KAG0390,21/06/2024,25,Ngara,6.0,Female,5-14,Death,Yes,Piped,240000,
+KAG0002,14/06/2024,24,Bukoba,80.0,Female,60+,Recovered,Yes,Well,350000,
+KAG0514,14/05/2024,20,Karagwe,76.0,Female,60+,Recovered,Yes,Piped,200000,Rural household
+KAG0360,06/07/2024,27,Ngara,48.0,male,15-59,Recovered,No,River,240000,
+KAG0050,09/07/2024,28,Karagwe,1.0,Male,Under 5,Death,No,Well,200000,
+KAG0420,02/07/2024,27,Muleba,76.0,female,60+,Recovered,Yes,River,260000,Refugee camp
+KAG0081,08/07/2024,28,Muleba,2.0,female,Under 5,Recovered,Yes,Well,260000,
+KAG0206,28/05/2024,22,Missenyi,76.0,Female,60+,Unknown,No,Piped,180000,
+KAG0035,11/06/2024,24,Missenyi,30.0,female,15-59,Unknown,No,Well,180000,Refugee camp
+KAG0431,26/06/2024,26,Ngara,57.0,Female,15-59,Recovered,No,Piped,240000,Fishing community
+KAG0264,04/08/2024,31,Bukoba,65.0,Male,60+,Recovered,No,Piped,350000,
+KAG0428,29/07/2024,31,Ngara,6.0,M,5-14,Recovered,No,River,240000,
+KAG0455,11/06/2024,24,Bukoba,66.0,Female,60+,Unknown,Yes,Piped,350000,
+KAG0444,17/07/2024,29,Karagwe,71.0,Male,60+,Recovered,No,River,200000,
+KAG0367,09/06/2024,23,Karagwe,40.0,Male,15-59,Recovered,Yes,River,200000,Rural household
+KAG0092,01/07/2024,27,Muleba,46.0,female,15-59,Recovered,No,River,260000,
+KAG0340,15/06/2024,24,Karagwe,62.0,Female,60+,Recovered,Yes,River,200000,Fishing community
+KAG0528,19/05/2024,20,Bukoba,84.0,M,60+,Recovered,No,River,350000,
+KAG0053,18/06/2024,25,Ngara,67.0,Male,60+,Recovered,Yes,Unknown,240000,Refugee camp
+KAG0346,09/07/2024,28,Missenyi,21.0,M,15-59,Recovered,Yes,River,180000,
+KAG0265,20/06/2024,25,Karagwe,56.0,Female,15-59,Recovered,No,Well,200000,Rural household
+KAG0242,16/06/2024,24,Muleba,61.0,Female,60+,Recovered,Yes,Piped,260000,Urban
+KAG0014,13/05/2024,20,Karagwe,60.0,Male,60+,Recovered,Yes,Piped,200000,
+KAG0316,27/07/2024,30,Karagwe,74.0,M,60+,Death,No,River,200000,
+KAG0089,24/07/2024,30,Karagwe,9.0,Male,5-14,Recovered,Yes,River,200000,Rural household
+KAG0388,07/06/2024,23,Ngara,68.0,Female,60+,Recovered,Yes,River,240000,
+KAG0274,15/07/2024,29,Bukoba,71.0,M,60+,Death,No,Piped,350000,
+KAG0167,24/06/2024,26,Ngara,28.0,Male,15-59,Recovered,No,Piped,240000,Urban
+KAG0329,11/06/2024,24,Bukoba,62.0,Female,60+,Recovered,No,River,350000,
+KAG0542,06/06/2024,23,Bukoba,54.0,female,15-59,Recovered,No,Well,350000,
+KAG0135,31/05/2024,22,Ngara,43.0,Female,15-59,Recovered,Yes,Piped,240000,
+KAG0307,13/06/2024,24,Ngara,65.0,Male,60+,Recovered,Yes,Well,240000,
+KAG0485,05/07/2024,27,Karagwe,82.0,Female,60+,Recovered,Yes,River,200000,Rural household
+KAG0533,30/05/2024,22,Karagwe,57.0,male,15-59,Recovered,Yes,River,200000,Urban
+KAG0505,29/07/2024,31,Karagwe,22.0,Female,15-59,Unknown,No,Piped,200000,
+KAG0244,11/07/2024,28,Karagwe,10.0,M,5-14,Recovered,Yes,Well,200000,
+KAG0190,29/06/2024,26,Bukoba,57.0,M,15-59,Recovered,No,Well,350000,
+KAG0476,15/06/2024,24,Muleba,46.0,Male,15-59,Recovered,Yes,Well,260000,
+KAG0511,27/05/2024,22,Missenyi,73.0,Male,60+,Recovered,Yes,River,180000,
+KAG0059,11/07/2024,28,Muleba,80.0,Female,60+,Recovered,No,Well,260000,Urban
+KAG0475,20/06/2024,25,Ngara,1.0,Male,Under 5,Recovered,No,Unknown,240000,Rural household
+KAG0253,16/06/2024,24,Karagwe,,female,Unknown,Recovered,No,River,200000,
+KAG0022,21/06/2024,25,Ngara,74.0,Male,60+,Recovered,Yes,Well,240000,Refugee camp
+KAG0314,29/06/2024,26,Bukoba,20.0,Male,15-59,Recovered,Yes,Well,350000,
+KAG0460,29/06/2024,26,Bukoba,2.0,M,Under 5,Unknown,Yes,Well,350000,
+KAG0161,26/06/2024,26,Missenyi,6.0,M,5-14,Recovered,Yes,Unknown,180000,
+KAG0277,01/07/2024,27,Bukoba,24.0,Female,15-59,Recovered,No,River,350000,Urban
+KAG0192,29/06/2024,26,Karagwe,,female,Unknown,Recovered,No,Well,200000,Rural household
+KAG0386,09/06/2024,23,Bukoba,57.0,Male,15-59,Recovered,No,Unknown,350000,
+KAG0414,19/06/2024,25,Muleba,46.0,Female,15-59,Recovered,No,Piped,260000,Rural household
+KAG0492,05/08/2024,32,Muleba,27.0,Female,15-59,Recovered,No,Unknown,260000,
+KAG0344,06/06/2024,23,Karagwe,59.0,M,15-59,Recovered,Yes,Well,200000,
+KAG0309,26/06/2024,26,Missenyi,58.0,Female,15-59,Unknown,Yes,Well,180000,
+KAG0131,03/07/2024,27,Muleba,4.0,male,Under 5,Recovered,Yes,Piped,260000,
+KAG0100,01/07/2024,27,Missenyi,73.0,Female,60+,Recovered,Yes,River,180000,
+KAG0373,11/07/2024,28,Muleba,16.0,Male,15-59,Recovered,No,Well,260000,Urban
+KAG0088,02/06/2024,22,Muleba,18.0,Male,15-59,Unknown,No,Well,260000,
+KAG0459,05/08/2024,32,Bukoba,12.0,Female,5-14,Recovered,Yes,River,350000,Urban
+KAG0331,02/06/2024,22,Karagwe,16.0,Female,15-59,Unknown,Yes,Unknown,200000,Fishing community
+KAG0215,17/07/2024,29,Missenyi,41.0,Male,15-59,Recovered,Yes,Unknown,180000,
+KAG0467,10/06/2024,24,Muleba,19.0,Male,15-59,Recovered,No,River,260000,
+KAG0122,06/07/2024,27,Karagwe,44.0,Male,15-59,Recovered,No,Well,200000,Fishing community
+KAG0021,19/06/2024,25,Bukoba,46.0,Female,15-59,Recovered,Yes,River,350000,
+KAG0072,05/06/2024,23,Karagwe,84.0,Female,60+,Unknown,Yes,River,200000,Rural household
+KAG0107,17/06/2024,25,Ngara,,Female,Unknown,Recovered,Yes,River,240000,
+KAG0271,11/06/2024,24,Ngara,26.0,Female,15-59,Recovered,Yes,Well,240000,Refugee camp
+KAG0436,05/07/2024,27,Karagwe,15.0,Female,15-59,Recovered,No,Unknown,200000,Rural household
+KAG0103,05/07/2024,27,Muleba,73.0,M,60+,Recovered,No,River,260000,

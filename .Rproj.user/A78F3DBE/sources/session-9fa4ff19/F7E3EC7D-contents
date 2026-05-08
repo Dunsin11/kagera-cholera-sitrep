@@ -1,0 +1,247 @@
+---
+title: "Data Visualization with ggplot2"
+subtitle: "Applied Public Health Analytics"
+format: html
+editor: visual
+---
+
+> **Learning Objective:** Master the grammar of graphics to build publication-ready visualizations of epidemiological data.
+
+------------------------------------------------------------------------
+
+## Setup
+
+```{r}
+library(ggplot2)
+library(dplyr)
+library(lubridate)
+```
+
+```{r}
+#| echo: false
+set.seed(7)
+n <- 420
+cholera <- data.frame(
+  case_id    = paste0("CH", 1:n),
+  date_onset = as.Date("2024-05-06") + sample(0:84, n, replace=TRUE, prob=dnorm(0:84, 42, 18)/sum(dnorm(0:84,42,18))),
+  district   = sample(c("Bukoba","Muleba","Missenyi","Karagwe","Ngara"), n, replace=TRUE, prob=c(0.30,0.22,0.18,0.17,0.13)),
+  age        = c(sample(1:75, n-12, replace=TRUE), rep(NA,12)),
+  sex        = sample(c("Male","Female"), n, replace=TRUE, prob=c(0.51,0.49)),
+  outcome    = sample(c("Recovered","Death"), n, replace=TRUE, prob=c(0.935,0.065))
+)
+cholera$age_group <- cut(cholera$age, breaks=c(0,5,15,60,Inf), labels=c("Under 5","5-14","15-59","60+"), right=FALSE)
+```
+
+```{r}
+#| eval: false
+cholera <- read.csv("cholera_outbreak.csv")
+cholera$date_onset <- as.Date(cholera$date_onset)
+```
+
+------------------------------------------------------------------------
+
+## 1. The ggplot2 Grammar
+
+Every ggplot2 visualization requires three essential components:
+
+1.  **Data**: The dataset you're visualizing
+2.  **Aesthetics**: Variables mapped to visual properties (axes, colors, sizes)
+3.  **Geometry**: The visual mark type (points, bars, lines, etc.)
+
+```{r}
+# create chart without asethetics, is going to display empty chart 
+ggplot(data = cholera, aes(x = district))
+```
+
+```{r}
+# Add a geometry layer to create a visualization
+ggplot(data = cholera, aes(x = district)) +
+  geom_bar()
+```
+
+**What's happening here?** R automatically counts the frequency of each district and plots it as a bar chart.
+
+------------------------------------------------------------------------
+
+## 2. Bar Charts
+
+```{r}
+# Basic bar chart with color
+ggplot(cholera, aes(x = district)) +
+  geom_bar(fill = "#028090") +
+  labs(
+    title = "Cholera Cases by District",
+    x = "District",
+    y = "Number of Cases",
+    caption = "Source: Kagera Regional Health Office, 2024"
+  )
+```
+
+```{r}
+# Sort bars by frequency (highest to lowest)
+ggplot(cholera, aes(x = reorder(district, district, function(x) -length(x)))) +
+  geom_bar(fill = "#028090") +
+  labs(title = "Sorted Cholera Cases by District", 
+       x = "District", 
+       y = "Cases") +
+  theme_minimal()
+```
+
+```{r}
+# Horizontal bars for better readability with long labels
+ggplot(cholera, aes(x = reorder(district, district, function(x) length(x)))) +
+  geom_bar(fill = "#028090") +
+  coord_flip() +
+  labs(title = "Cholera Cases by District", 
+       x = NULL, 
+       y = "Cases") +
+  theme_minimal()
+```
+
+------------------------------------------------------------------------
+
+## 3. Histograms
+
+```{r}
+# Age distribution — continuous variable
+cholera |>
+  filter(!is.na(age)) |>
+  ggplot(aes(x = age)) +
+  geom_histogram(fill = "#028090", color = "white", binwidth = 5) +
+  labs(title = "Age Distribution of Cholera Cases", 
+       x = "Age (years)", 
+       y = "Frequency") +
+  theme_minimal()
+```
+
+```{r}
+# Adjust bin width to reveal patterns (experiment with 1, 5, or 10)
+cholera |>
+  filter(!is.na(age)) |>
+  ggplot(aes(x = age)) +
+  geom_histogram(binwidth = 10, fill = "#028090", color = "white") +
+  labs(title = "Age Distribution (5-year bins)", 
+       x = "Age", 
+       y = "Cases") +
+  theme_minimal()
+```
+
+------------------------------------------------------------------------
+
+## 4. Epidemic Curves
+
+The epidemic curve is one of the most important tools in disease surveillance. It shows disease burden over time.
+
+```{r}
+# Create weekly dates for better readability
+cholera <- cholera |>
+  mutate(epi_week = floor_date(date_onset, "week"))
+
+head(cholera[, c("date_onset", "epi_week")])
+```
+
+```{r}
+# Basic epidemic curve
+ggplot(cholera, aes(x = epi_week)) +
+  geom_bar(fill = "#D62839", width = 6) +
+  labs(
+    title = "Cholera Epidemic Curve — Kagera Region, 2024",
+    x = "Date of Symptom Onset (weekly)",
+    y = "Number of Cases",
+    caption = "Each bar represents one week."
+  ) +
+  theme_minimal()
+```
+
+**Key questions:** When did the outbreak start? When did it peak? Is it declining?
+
+```{r}
+# Stratify by district to identify hotspots
+ggplot(cholera, aes(x = epi_week, fill = district)) +
+  geom_bar(width = 6) +
+  labs(title = "Epidemic Curve by District", 
+       x = "Epi Week", 
+       y = "Cases", 
+       fill = "District") +
+  theme_minimal() +
+  theme(legend.position = "bottom")
+```
+
+### Line Graphs for Epidemic Curves
+
+Line plots are equally common in epidemiology — they emphasize trends and are especially useful when overlaying multiple groups.
+
+```{r}
+# First, count cases per week
+weekly_cases <- cholera |>
+  group_by(epi_week) |>
+  summarise(cases = n(), .groups = "drop")
+
+# Basic line graph
+ggplot(weekly_cases, aes(x = epi_week, y = cases)) +
+  geom_line(color = "#D62839", linewidth = 1) +
+  geom_point(color = "#D62839", size = 2) +
+  labs(
+    title = "Cholera Epidemic Curve — Kagera Region, 2024",
+    x = "Date of Symptom Onset (weekly)",
+    y = "Number of Cases",
+    caption = "Line graph emphasizes trend direction and momentum."
+  ) +
+  theme_minimal()
+```
+
+```{r}
+# Line graph by district
+weekly_by_district <- cholera |>
+  group_by(epi_week, district) |>
+  summarise(cases = n(), .groups = "drop")
+
+ggplot(weekly_by_district, aes(x = epi_week, y = cases, color = district)) +
+  geom_line(linewidth = 1) +
+  geom_point(size = 1.5) +
+  scale_color_brewer(palette = "Set2") +
+  labs(title = "Epidemic Curve by District", 
+       x = "Epi Week", 
+       y = "Cases", 
+       color = "District") +
+  theme_minimal() +
+  theme(legend.position = "bottom")
+```
+
+**When to use:** Bars emphasize discrete counts; lines emphasize continuity and momentum over time.
+
+------------------------------------------------------------------------
+
+------------------------------------------------------------------------
+
+## 5. Small Multiples (Faceting)
+
+Use faceting to create separate subplots for different groups, making comparisons easier.
+
+```{r}
+# Epidemic curve for each district
+ggplot(cholera, aes(x = epi_week)) +
+  geom_bar(fill = "#028090", width = 6) +
+  facet_wrap(~ district, ncol = 3) +
+  labs(title = "Weekly Cases by District", 
+       x = "Epi Week", 
+       y = "Cases") +
+  theme_minimal() +
+  theme(
+    axis.text.x = element_text(angle = 45, hjust = 1, size = 7),
+    strip.background = element_rect(fill = "#0B3D5E"),
+    strip.text = element_text(color = "white", face = "bold")
+  )
+```
+
+## 7. Key Takeaways
+
+-   **Think before you plot:** What specific question are you trying to answer?
+
+-   **Use the grammar of graphics:** Data → Aesthetics → Geometry → Refinements
+
+-   **Choose the right chart type:** Bar charts for categories, histograms for continuous data, epidemic curves for trends over time
+
+-   **Make it readable:** Use clear labels, sort bars meaningfully, and consider your audience
+
+-   **Iterate:** Build charts layer by layer; add colors, themes, and facets to reveal patterns
